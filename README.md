@@ -4,6 +4,8 @@ The small Windows helper for **Watch Sync** in the **Twitchify** widget for iCUE
 
 It replaces the Twitchify Watch Sync Helper module of **Qaem Hub**, which is discontinued. It uses the same port and protocol, so the widget you already have keeps working: there's nothing to update in iCUE.
 
+**[Setup guide](SETUP.md)**: step-by-step setup and troubleshooting. Also on the QaemDev website: https://qaemdev.com/guides/twitchify-setup
+
 ## Install
 
 1. **If Qaem Hub is installed, uninstall it first:** Settings > Apps > Installed apps > Qaem Hub > Uninstall. The installer refuses to run while Qaem Hub is installed.
@@ -25,4 +27,7 @@ Settings > Apps > Installed apps > **Twitchify Watch Sync Helper** > Uninstall. 
 
 ## Support
 
-https://qaemdev.com/products/twitchify
+- [Setup guide](SETUP.md)
+- QaemDev website: https://qaemdev.com/guides/twitchify-setup
+- https://qaemdev.com/products/twitchify
+
